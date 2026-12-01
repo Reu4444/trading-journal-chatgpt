@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 03:12 UTC",
+  "last_updated": "2026-12-01 09:50 UTC",
   "summary": {
     "executions_count": 530,
     "closed_trades_count": 292,
@@ -5264,6 +5264,24 @@
     },
     {
       "trade_id": "open_",
+      "open_date": "20261127;1",
+      "close_date": "",
+      "symbol": "USFD",
+      "side": "Long",
+      "quantity": 10.0,
+      "entry_price": 112.61,
+      "exit_price": "",
+      "currency": "USD",
+      "realized_pnl": 0,
+      "commission": 0.35,
+      "strategy": "",
+      "note": "Open position",
+      "entry_exec_id": "",
+      "exit_exec_id": "",
+      "asset_class": "STK"
+    },
+    {
+      "trade_id": "open_",
       "open_date": "20261125;1",
       "close_date": "",
       "symbol": "DIS",
@@ -5549,24 +5567,6 @@
       "entry_exec_id": "",
       "exit_exec_id": "",
       "asset_class": "STK"
-    },
-    {
-      "trade_id": "open_",
-      "open_date": "20251128;1",
-      "close_date": "",
-      "symbol": "CVX   251128P00148000",
-      "side": "Long",
-      "quantity": 1.0,
-      "entry_price": 0.0,
-      "exit_price": "",
-      "currency": "USD",
-      "realized_pnl": 0,
-      "commission": 0.0,
-      "strategy": "",
-      "note": "Open position",
-      "entry_exec_id": "",
-      "exit_exec_id": "",
-      "asset_class": "OPT"
     }
   ]
 }
