@@ -1,1077 +1,1077 @@
 {
   "source": "Yahoo Finance",
-  "last_updated": "2026-12-04 10:36 UTC",
+  "last_updated": "2026-12-05 02:52 UTC",
   "prices": {
     "AAOI": {
       "symbol": "AAOI",
       "raw_symbol": "AAOI",
       "yahoo_symbol": "AAOI",
-      "price": 43.73,
-      "last_price_date": "2026-12-03"
+      "price": 39.25,
+      "last_price_date": "2026-12-04"
     },
     "AAPL": {
       "symbol": "AAPL",
       "raw_symbol": "AAPL",
       "yahoo_symbol": "AAPL",
-      "price": 346.85,
-      "last_price_date": "2026-12-03"
+      "price": 345.87,
+      "last_price_date": "2026-12-04"
     },
     "ABAT": {
       "symbol": "ABAT",
       "raw_symbol": "ABAT",
       "yahoo_symbol": "ABAT",
-      "price": 0.981,
-      "last_price_date": "2026-12-03"
+      "price": 0.9022,
+      "last_price_date": "2026-12-04"
     },
     "ABBV": {
       "symbol": "ABBV",
       "raw_symbol": "ABBV",
       "yahoo_symbol": "ABBV",
-      "price": 285.6,
-      "last_price_date": "2026-12-03"
+      "price": 289.55,
+      "last_price_date": "2026-12-04"
     },
     "ABNB": {
       "symbol": "ABNB",
       "raw_symbol": "ABNB",
       "yahoo_symbol": "ABNB",
-      "price": 182.18,
-      "last_price_date": "2026-12-03"
+      "price": 180.46,
+      "last_price_date": "2026-12-04"
     },
     "AHR": {
       "symbol": "AHR",
       "raw_symbol": "AHR",
       "yahoo_symbol": "AHR",
-      "price": 60.65,
-      "last_price_date": "2026-12-03"
+      "price": 61.99,
+      "last_price_date": "2026-12-04"
     },
     "AMAT": {
       "symbol": "AMAT",
       "raw_symbol": "AMAT",
       "yahoo_symbol": "AMAT",
-      "price": 344.08,
-      "last_price_date": "2026-12-03"
+      "price": 321.6,
+      "last_price_date": "2026-12-04"
     },
     "ANF": {
       "symbol": "ANF",
       "raw_symbol": "ANF",
       "yahoo_symbol": "ANF",
-      "price": 178.06,
-      "last_price_date": "2026-12-03"
+      "price": 184.17,
+      "last_price_date": "2026-12-04"
     },
     "ARM": {
       "symbol": "ARM",
       "raw_symbol": "ARM",
       "yahoo_symbol": "ARM",
-      "price": 179.63,
-      "last_price_date": "2026-12-03"
+      "price": 161.39,
+      "last_price_date": "2026-12-04"
     },
     "ARW": {
       "symbol": "ARW",
       "raw_symbol": "ARW",
       "yahoo_symbol": "ARW",
-      "price": 183.2,
-      "last_price_date": "2026-12-03"
+      "price": 180.63,
+      "last_price_date": "2026-12-04"
     },
     "AS": {
       "symbol": "AS",
       "raw_symbol": "AS",
       "yahoo_symbol": "AS",
-      "price": 31.09,
-      "last_price_date": "2026-12-03"
+      "price": 30.41,
+      "last_price_date": "2026-12-04"
     },
     "ASTS": {
       "symbol": "ASTS",
       "raw_symbol": "ASTS",
       "yahoo_symbol": "ASTS",
-      "price": 30.39,
-      "last_price_date": "2026-12-03"
+      "price": 27.94,
+      "last_price_date": "2026-12-04"
     },
     "ASX": {
       "symbol": "ASX",
       "raw_symbol": "ASX",
       "yahoo_symbol": "ASX",
-      "price": 35.69,
-      "last_price_date": "2026-12-03"
+      "price": 34.17,
+      "last_price_date": "2026-12-04"
     },
     "AVT": {
       "symbol": "AVT",
       "raw_symbol": "AVT",
       "yahoo_symbol": "AVT",
-      "price": 78.48,
-      "last_price_date": "2026-12-03"
+      "price": 76.98,
+      "last_price_date": "2026-12-04"
     },
     "AXP": {
       "symbol": "AXP",
       "raw_symbol": "AXP",
       "yahoo_symbol": "AXP",
-      "price": 313.06,
-      "last_price_date": "2026-12-03"
+      "price": 309.04,
+      "last_price_date": "2026-12-04"
     },
     "BA": {
       "symbol": "BA",
       "raw_symbol": "BA",
       "yahoo_symbol": "BA",
-      "price": 173.57,
-      "last_price_date": "2026-12-03"
+      "price": 169.49,
+      "last_price_date": "2026-12-04"
     },
     "BBD": {
       "symbol": "BBD",
       "raw_symbol": "BBD",
       "yahoo_symbol": "BBD",
-      "price": 2.55,
-      "last_price_date": "2026-12-03"
+      "price": 2.5,
+      "last_price_date": "2026-12-04"
     },
     "BE": {
       "symbol": "BE",
       "raw_symbol": "BE",
       "yahoo_symbol": "BE",
-      "price": 227.18,
-      "last_price_date": "2026-12-03"
+      "price": 215.51,
+      "last_price_date": "2026-12-04"
     },
     "BEN": {
       "symbol": "BEN",
       "raw_symbol": "BEN",
       "yahoo_symbol": "BEN",
-      "price": 34.7,
-      "last_price_date": "2026-12-03"
+      "price": 34.14,
+      "last_price_date": "2026-12-04"
     },
     "BLK": {
       "symbol": "BLK",
       "raw_symbol": "BLK",
       "yahoo_symbol": "BLK",
-      "price": 1158.36,
-      "last_price_date": "2026-12-03"
+      "price": 1144.7,
+      "last_price_date": "2026-12-04"
     },
     "BMA": {
       "symbol": "BMA",
       "raw_symbol": "BMA",
       "yahoo_symbol": "BMA",
-      "price": 49.76,
-      "last_price_date": "2026-12-03"
+      "price": 51.85,
+      "last_price_date": "2026-12-04"
     },
     "BMNR": {
       "symbol": "BMNR",
       "raw_symbol": "BMNR",
       "yahoo_symbol": "BMNR",
-      "price": 13.17,
-      "last_price_date": "2026-12-03"
+      "price": 12.27,
+      "last_price_date": "2026-12-04"
     },
     "BNY": {
       "symbol": "BNY",
       "raw_symbol": "BNY",
       "yahoo_symbol": "BNY",
-      "price": 147.99,
-      "last_price_date": "2026-12-03"
+      "price": 146.14,
+      "last_price_date": "2026-12-04"
     },
     "BRKB": {
       "symbol": "BRKB",
       "raw_symbol": "BRK B",
       "yahoo_symbol": "BRK-B",
-      "price": 574.46,
-      "last_price_date": "2026-12-03"
+      "price": 581.95,
+      "last_price_date": "2026-12-04"
     },
     "BUD": {
       "symbol": "BUD",
       "raw_symbol": "BUD",
       "yahoo_symbol": "BUD",
-      "price": 78.46,
-      "last_price_date": "2026-12-03"
+      "price": 78.1,
+      "last_price_date": "2026-12-04"
     },
     "CAT": {
       "symbol": "CAT",
       "raw_symbol": "CAT",
       "yahoo_symbol": "CAT",
-      "price": 596.11,
-      "last_price_date": "2026-12-03"
+      "price": 586.44,
+      "last_price_date": "2026-12-04"
     },
     "CAVA": {
       "symbol": "CAVA",
       "raw_symbol": "CAVA",
       "yahoo_symbol": "CAVA",
-      "price": 61.97,
-      "last_price_date": "2026-12-03"
+      "price": 59.89,
+      "last_price_date": "2026-12-04"
     },
     "CBOE": {
       "symbol": "CBOE",
       "raw_symbol": "CBOE",
       "yahoo_symbol": "CBOE",
-      "price": 369.73,
-      "last_price_date": "2026-12-03"
+      "price": 371.25,
+      "last_price_date": "2026-12-04"
     },
     "CIFR": {
       "symbol": "CIFR",
       "raw_symbol": "CIFR",
       "yahoo_symbol": "CIFR",
-      "price": 7.39,
-      "last_price_date": "2026-12-03"
+      "price": 7.0,
+      "last_price_date": "2026-12-04"
     },
     "CME": {
       "symbol": "CME",
       "raw_symbol": "CME",
       "yahoo_symbol": "CME",
-      "price": 317.08,
-      "last_price_date": "2026-12-03"
+      "price": 319.43,
+      "last_price_date": "2026-12-04"
     },
     "CMG": {
       "symbol": "CMG",
       "raw_symbol": "CMG",
       "yahoo_symbol": "CMG",
-      "price": 38.6,
-      "last_price_date": "2026-12-03"
+      "price": 38.65,
+      "last_price_date": "2026-12-04"
     },
     "COCO": {
       "symbol": "COCO",
       "raw_symbol": "COCO",
       "yahoo_symbol": "COCO",
-      "price": 60.62,
-      "last_price_date": "2026-12-03"
+      "price": 61.83,
+      "last_price_date": "2026-12-04"
     },
     "COMP": {
       "symbol": "COMP",
       "raw_symbol": "COMP",
       "yahoo_symbol": "COMP",
-      "price": 10.9,
-      "last_price_date": "2026-12-03"
+      "price": 11.05,
+      "last_price_date": "2026-12-04"
     },
     "CRDO": {
       "symbol": "CRDO",
       "raw_symbol": "CRDO",
       "yahoo_symbol": "CRDO",
-      "price": 113.55,
-      "last_price_date": "2026-12-03"
+      "price": 102.25,
+      "last_price_date": "2026-12-04"
     },
     "CROX": {
       "symbol": "CROX",
       "raw_symbol": "CROX",
       "yahoo_symbol": "CROX",
-      "price": 164.61,
-      "last_price_date": "2026-12-03"
+      "price": 161.09,
+      "last_price_date": "2026-12-04"
     },
     "CRWV": {
       "symbol": "CRWV",
       "raw_symbol": "CRWV",
       "yahoo_symbol": "CRWV",
-      "price": 54.62,
-      "last_price_date": "2026-12-03"
+      "price": 47.94,
+      "last_price_date": "2026-12-04"
     },
     "DAL": {
       "symbol": "DAL",
       "raw_symbol": "DAL",
       "yahoo_symbol": "DAL",
-      "price": 84.0,
-      "last_price_date": "2026-12-03"
+      "price": 83.38,
+      "last_price_date": "2026-12-04"
     },
     "DE": {
       "symbol": "DE",
       "raw_symbol": "DE",
       "yahoo_symbol": "DE",
-      "price": 665.79,
-      "last_price_date": "2026-12-03"
+      "price": 670.16,
+      "last_price_date": "2026-12-04"
     },
     "DELL": {
       "symbol": "DELL",
       "raw_symbol": "DELL",
       "yahoo_symbol": "DELL",
-      "price": 376.18,
-      "last_price_date": "2026-12-03"
+      "price": 355.17,
+      "last_price_date": "2026-12-04"
     },
     "DGX": {
       "symbol": "DGX",
       "raw_symbol": "DGX",
       "yahoo_symbol": "DGX",
-      "price": 264.55,
-      "last_price_date": "2026-12-03"
+      "price": 270.37,
+      "last_price_date": "2026-12-04"
     },
     "DIS": {
       "symbol": "DIS",
       "raw_symbol": "DIS",
       "yahoo_symbol": "DIS",
-      "price": 129.95,
-      "last_price_date": "2026-12-03"
+      "price": 130.03,
+      "last_price_date": "2026-12-04"
     },
     "EBAY": {
       "symbol": "EBAY",
       "raw_symbol": "EBAY",
       "yahoo_symbol": "EBAY",
-      "price": 107.39,
-      "last_price_date": "2026-12-03"
+      "price": 108.01,
+      "last_price_date": "2026-12-04"
     },
     "EEM": {
       "symbol": "EEM",
       "raw_symbol": "EEM",
       "yahoo_symbol": "EEM",
-      "price": 60.55,
-      "last_price_date": "2026-12-03"
+      "price": 59.13,
+      "last_price_date": "2026-12-04"
     },
     "ENLT": {
       "symbol": "ENLT",
       "raw_symbol": "ENLT",
       "yahoo_symbol": "ENLT",
-      "price": 78.03,
-      "last_price_date": "2026-12-03"
+      "price": 77.48,
+      "last_price_date": "2026-12-04"
     },
     "EWZ": {
       "symbol": "EWZ",
       "raw_symbol": "EWZ",
       "yahoo_symbol": "EWZ",
-      "price": 31.36,
-      "last_price_date": "2026-12-03"
+      "price": 31.15,
+      "last_price_date": "2026-12-04"
     },
     "FANG": {
       "symbol": "FANG",
       "raw_symbol": "FANG",
       "yahoo_symbol": "FANG",
-      "price": 181.5,
-      "last_price_date": "2026-12-03"
+      "price": 182.37,
+      "last_price_date": "2026-12-04"
     },
     "FDX": {
       "symbol": "FDX",
       "raw_symbol": "FDX",
       "yahoo_symbol": "FDX",
-      "price": 324.91,
-      "last_price_date": "2026-12-03"
+      "price": 324.28,
+      "last_price_date": "2026-12-04"
     },
     "FLYW": {
       "symbol": "FLYW",
       "raw_symbol": "FLYW",
       "yahoo_symbol": "FLYW",
-      "price": 23.29,
-      "last_price_date": "2026-12-03"
+      "price": 24.24,
+      "last_price_date": "2026-12-04"
     },
     "FTAI": {
       "symbol": "FTAI",
       "raw_symbol": "FTAI",
       "yahoo_symbol": "FTAI",
-      "price": 184.5,
-      "last_price_date": "2026-12-03"
+      "price": 179.14,
+      "last_price_date": "2026-12-04"
     },
     "FTNT": {
       "symbol": "FTNT",
       "raw_symbol": "FTNT",
       "yahoo_symbol": "FTNT",
-      "price": 164.58,
-      "last_price_date": "2026-12-03"
+      "price": 178.25,
+      "last_price_date": "2026-12-04"
     },
     "GCT": {
       "symbol": "GCT",
       "raw_symbol": "GCT",
       "yahoo_symbol": "GCT",
-      "price": 69.92,
-      "last_price_date": "2026-12-03"
+      "price": 71.71,
+      "last_price_date": "2026-12-04"
     },
     "GEV": {
       "symbol": "GEV",
       "raw_symbol": "GEV",
       "yahoo_symbol": "GEV",
-      "price": 841.39,
-      "last_price_date": "2026-12-03"
+      "price": 785.17,
+      "last_price_date": "2026-12-04"
     },
     "GFS": {
       "symbol": "GFS",
       "raw_symbol": "GFS",
       "yahoo_symbol": "GFS",
-      "price": 41.12,
-      "last_price_date": "2026-12-03"
+      "price": 38.59,
+      "last_price_date": "2026-12-04"
     },
     "GKOS": {
       "symbol": "GKOS",
       "raw_symbol": "GKOS",
       "yahoo_symbol": "GKOS",
-      "price": 263.79,
-      "last_price_date": "2026-12-03"
+      "price": 266.37,
+      "last_price_date": "2026-12-04"
     },
     "GOOGL": {
       "symbol": "GOOGL",
       "raw_symbol": "GOOGL",
       "yahoo_symbol": "GOOGL",
-      "price": 291.71,
-      "last_price_date": "2026-12-03"
+      "price": 285.39,
+      "last_price_date": "2026-12-04"
     },
     "GPN": {
       "symbol": "GPN",
       "raw_symbol": "GPN",
       "yahoo_symbol": "GPN",
-      "price": 95.59,
-      "last_price_date": "2026-12-03"
+      "price": 94.57,
+      "last_price_date": "2026-12-04"
     },
     "HNGE": {
       "symbol": "HNGE",
       "raw_symbol": "HNGE",
       "yahoo_symbol": "HNGE",
-      "price": 117.14,
-      "last_price_date": "2026-12-03"
+      "price": 118.72,
+      "last_price_date": "2026-12-04"
     },
     "HOOD": {
       "symbol": "HOOD",
       "raw_symbol": "HOOD",
       "yahoo_symbol": "HOOD",
-      "price": 73.2,
-      "last_price_date": "2026-12-03"
+      "price": 69.06,
+      "last_price_date": "2026-12-04"
     },
     "IBM": {
       "symbol": "IBM",
       "raw_symbol": "IBM",
       "yahoo_symbol": "IBM",
-      "price": 274.67,
-      "last_price_date": "2026-12-03"
+      "price": 270.61,
+      "last_price_date": "2026-12-04"
     },
     "ICLR": {
       "symbol": "ICLR",
       "raw_symbol": "ICLR",
       "yahoo_symbol": "ICLR",
-      "price": 211.76,
-      "last_price_date": "2026-12-03"
+      "price": 215.42,
+      "last_price_date": "2026-12-04"
     },
     "IGV": {
       "symbol": "IGV",
       "raw_symbol": "IGV",
       "yahoo_symbol": "IGV",
-      "price": 102.25,
-      "last_price_date": "2026-12-03"
+      "price": 100.92,
+      "last_price_date": "2026-12-04"
     },
     "IMVT": {
       "symbol": "IMVT",
       "raw_symbol": "IMVT",
       "yahoo_symbol": "IMVT",
-      "price": 39.04,
-      "last_price_date": "2026-12-03"
+      "price": 37.71,
+      "last_price_date": "2026-12-04"
     },
     "IONQ": {
       "symbol": "IONQ",
       "raw_symbol": "IONQ",
       "yahoo_symbol": "IONQ",
-      "price": 34.64,
-      "last_price_date": "2026-12-03"
+      "price": 30.99,
+      "last_price_date": "2026-12-04"
     },
     "IRDM": {
       "symbol": "IRDM",
       "raw_symbol": "IRDM",
       "yahoo_symbol": "IRDM",
-      "price": 46.55,
-      "last_price_date": "2026-12-03"
+      "price": 45.72,
+      "last_price_date": "2026-12-04"
     },
     "ISRG": {
       "symbol": "ISRG",
       "raw_symbol": "ISRG",
       "yahoo_symbol": "ISRG",
-      "price": 419.0,
-      "last_price_date": "2026-12-03"
+      "price": 421.63,
+      "last_price_date": "2026-12-04"
     },
     "IT": {
       "symbol": "IT",
       "raw_symbol": "IT",
       "yahoo_symbol": "IT",
-      "price": 185.0,
-      "last_price_date": "2026-12-03"
+      "price": 189.74,
+      "last_price_date": "2026-12-04"
     },
     "JBHT": {
       "symbol": "JBHT",
       "raw_symbol": "JBHT",
       "yahoo_symbol": "JBHT",
-      "price": 238.93,
-      "last_price_date": "2026-12-03"
+      "price": 237.04,
+      "last_price_date": "2026-12-04"
     },
     "JBL": {
       "symbol": "JBL",
       "raw_symbol": "JBL",
       "yahoo_symbol": "JBL",
-      "price": 257.75,
-      "last_price_date": "2026-12-03"
+      "price": 245.68,
+      "last_price_date": "2026-12-04"
     },
     "JNJ": {
       "symbol": "JNJ",
       "raw_symbol": "JNJ",
       "yahoo_symbol": "JNJ",
-      "price": 264.38,
-      "last_price_date": "2026-12-03"
+      "price": 268.29,
+      "last_price_date": "2026-12-04"
     },
     "KMI": {
       "symbol": "KMI",
       "raw_symbol": "KMI",
       "yahoo_symbol": "KMI",
-      "price": 33.11,
-      "last_price_date": "2026-12-03"
+      "price": 33.23,
+      "last_price_date": "2026-12-04"
     },
     "KMX": {
       "symbol": "KMX",
       "raw_symbol": "KMX",
       "yahoo_symbol": "KMX",
-      "price": 50.02,
-      "last_price_date": "2026-12-03"
+      "price": 49.6,
+      "last_price_date": "2026-12-04"
     },
     "LEU": {
       "symbol": "LEU",
       "raw_symbol": "LEU",
       "yahoo_symbol": "LEU",
-      "price": 90.96,
-      "last_price_date": "2026-12-03"
+      "price": 83.5,
+      "last_price_date": "2026-12-04"
     },
     "LIFE": {
       "symbol": "LIFE",
       "raw_symbol": "LIFE",
       "yahoo_symbol": "LIFE",
-      "price": 36.38,
-      "last_price_date": "2026-12-03"
+      "price": 37.5,
+      "last_price_date": "2026-12-04"
     },
     "LITE": {
       "symbol": "LITE",
       "raw_symbol": "LITE",
       "yahoo_symbol": "LITE",
-      "price": 612.64,
-      "last_price_date": "2026-12-03"
+      "price": 577.87,
+      "last_price_date": "2026-12-04"
     },
     "LLY": {
       "symbol": "LLY",
       "raw_symbol": "LLY",
       "yahoo_symbol": "LLY",
-      "price": 1390.95,
-      "last_price_date": "2026-12-03"
+      "price": 1424.07,
+      "last_price_date": "2026-12-04"
     },
     "LRCX": {
       "symbol": "LRCX",
       "raw_symbol": "LRCX",
       "yahoo_symbol": "LRCX",
-      "price": 210.94,
-      "last_price_date": "2026-12-03"
+      "price": 196.5,
+      "last_price_date": "2026-12-04"
     },
     "LSCC": {
       "symbol": "LSCC",
       "raw_symbol": "LSCC",
       "yahoo_symbol": "LSCC",
-      "price": 143.97,
-      "last_price_date": "2026-12-03"
+      "price": 144.03,
+      "last_price_date": "2026-12-04"
     },
     "MAR": {
       "symbol": "MAR",
       "raw_symbol": "MAR",
       "yahoo_symbol": "MAR",
-      "price": 424.05,
-      "last_price_date": "2026-12-03"
+      "price": 423.03,
+      "last_price_date": "2026-12-04"
     },
     "MCD": {
       "symbol": "MCD",
       "raw_symbol": "MCD",
       "yahoo_symbol": "MCD",
-      "price": 281.0,
-      "last_price_date": "2026-12-03"
+      "price": 284.64,
+      "last_price_date": "2026-12-04"
     },
     "MCHP": {
       "symbol": "MCHP",
       "raw_symbol": "MCHP",
       "yahoo_symbol": "MCHP",
-      "price": 66.835,
-      "last_price_date": "2026-12-03"
+      "price": 62.5,
+      "last_price_date": "2026-12-04"
     },
     "META": {
       "symbol": "META",
       "raw_symbol": "META",
       "yahoo_symbol": "META",
-      "price": 627.51,
-      "last_price_date": "2026-12-03"
+      "price": 625.7,
+      "last_price_date": "2026-12-04"
     },
     "MMYT": {
       "symbol": "MMYT",
       "raw_symbol": "MMYT",
       "yahoo_symbol": "MMYT",
-      "price": 52.19,
-      "last_price_date": "2026-12-03"
+      "price": 51.11,
+      "last_price_date": "2026-12-04"
     },
     "MRNA": {
       "symbol": "MRNA",
       "raw_symbol": "MRNA",
       "yahoo_symbol": "MRNA",
-      "price": 245.96,
-      "last_price_date": "2026-12-03"
+      "price": 253.34,
+      "last_price_date": "2026-12-04"
     },
     "MSFT": {
       "symbol": "MSFT",
       "raw_symbol": "MSFT",
       "yahoo_symbol": "MSFT",
-      "price": 467.11,
-      "last_price_date": "2026-12-03"
+      "price": 450.0,
+      "last_price_date": "2026-12-04"
     },
     "MSGS": {
       "symbol": "MSGS",
       "raw_symbol": "MSGS",
       "yahoo_symbol": "MSGS",
       "price": 384.39,
-      "last_price_date": "2026-12-03"
+      "last_price_date": "2026-12-04"
     },
     "MSTR": {
       "symbol": "MSTR",
       "raw_symbol": "MSTR",
       "yahoo_symbol": "MSTR",
-      "price": 70.96,
-      "last_price_date": "2026-12-03"
+      "price": 64.4,
+      "last_price_date": "2026-12-04"
     },
     "MU": {
       "symbol": "MU",
       "raw_symbol": "MU",
       "yahoo_symbol": "MU",
-      "price": 761.1,
-      "last_price_date": "2026-12-03"
+      "price": 727.08,
+      "last_price_date": "2026-12-04"
     },
     "MUFG": {
       "symbol": "MUFG",
       "raw_symbol": "MUFG",
       "yahoo_symbol": "MUFG",
-      "price": 20.54,
-      "last_price_date": "2026-12-03"
+      "price": 20.45,
+      "last_price_date": "2026-12-04"
     },
     "NBIS": {
       "symbol": "NBIS",
       "raw_symbol": "NBIS",
       "yahoo_symbol": "NBIS",
-      "price": 114.85,
-      "last_price_date": "2026-12-03"
+      "price": 101.65,
+      "last_price_date": "2026-12-04"
     },
     "NFLX": {
       "symbol": "NFLX",
       "raw_symbol": "NFLX",
       "yahoo_symbol": "NFLX",
-      "price": 59.78,
-      "last_price_date": "2026-12-03"
+      "price": 57.98,
+      "last_price_date": "2026-12-04"
     },
     "NKE": {
       "symbol": "NKE",
       "raw_symbol": "NKE",
       "yahoo_symbol": "NKE",
-      "price": 36.07,
-      "last_price_date": "2026-12-03"
+      "price": 34.74,
+      "last_price_date": "2026-12-04"
     },
     "NOK": {
       "symbol": "NOK",
       "raw_symbol": "NOK",
       "yahoo_symbol": "NOK",
-      "price": 8.24,
-      "last_price_date": "2026-12-03"
+      "price": 7.92,
+      "last_price_date": "2026-12-04"
     },
     "NOW": {
       "symbol": "NOW",
       "raw_symbol": "NOW",
       "yahoo_symbol": "NOW",
-      "price": 87.75,
-      "last_price_date": "2026-12-03"
+      "price": 84.46,
+      "last_price_date": "2026-12-04"
     },
     "NTAP": {
       "symbol": "NTAP",
       "raw_symbol": "NTAP",
       "yahoo_symbol": "NTAP",
-      "price": 175.19,
-      "last_price_date": "2026-12-03"
+      "price": 172.42,
+      "last_price_date": "2026-12-04"
     },
     "NTRA": {
       "symbol": "NTRA",
       "raw_symbol": "NTRA",
       "yahoo_symbol": "NTRA",
-      "price": 304.78,
-      "last_price_date": "2026-12-03"
+      "price": 306.53,
+      "last_price_date": "2026-12-04"
     },
     "NUE": {
       "symbol": "NUE",
       "raw_symbol": "NUE",
       "yahoo_symbol": "NUE",
-      "price": 262.9,
-      "last_price_date": "2026-12-03"
+      "price": 274.16,
+      "last_price_date": "2026-12-04"
     },
     "NVDA": {
       "symbol": "NVDA",
       "raw_symbol": "NVDA",
       "yahoo_symbol": "NVDA",
-      "price": 150.57,
-      "last_price_date": "2026-12-03"
+      "price": 138.81,
+      "last_price_date": "2026-12-04"
     },
     "OHI": {
       "symbol": "OHI",
       "raw_symbol": "OHI",
       "yahoo_symbol": "OHI",
-      "price": 47.56,
-      "last_price_date": "2026-12-03"
+      "price": 48.65,
+      "last_price_date": "2026-12-04"
     },
     "ONDS": {
       "symbol": "ONDS",
       "raw_symbol": "ONDS",
       "yahoo_symbol": "ONDS",
-      "price": 4.45,
-      "last_price_date": "2026-12-03"
+      "price": 4.34,
+      "last_price_date": "2026-12-04"
     },
     "OPEN": {
       "symbol": "OPEN",
       "raw_symbol": "OPEN",
       "yahoo_symbol": "OPEN",
-      "price": 1.17,
-      "last_price_date": "2026-12-03"
+      "price": 1.11,
+      "last_price_date": "2026-12-04"
     },
     "PCAR": {
       "symbol": "PCAR",
       "raw_symbol": "PCAR",
       "yahoo_symbol": "PCAR",
-      "price": 113.11,
-      "last_price_date": "2026-12-03"
+      "price": 113.69,
+      "last_price_date": "2026-12-04"
     },
     "PDD": {
       "symbol": "PDD",
       "raw_symbol": "PDD",
       "yahoo_symbol": "PDD",
-      "price": 85.33,
-      "last_price_date": "2026-12-03"
+      "price": 83.94,
+      "last_price_date": "2026-12-04"
     },
     "PENG": {
       "symbol": "PENG",
       "raw_symbol": "PENG",
       "yahoo_symbol": "PENG",
-      "price": 46.39,
-      "last_price_date": "2026-12-03"
+      "price": 43.8,
+      "last_price_date": "2026-12-04"
     },
     "PFE": {
       "symbol": "PFE",
       "raw_symbol": "PFE",
       "yahoo_symbol": "PFE",
-      "price": 28.32,
-      "last_price_date": "2026-12-03"
+      "price": 28.86,
+      "last_price_date": "2026-12-04"
     },
     "PL": {
       "symbol": "PL",
       "raw_symbol": "PL",
       "yahoo_symbol": "PL",
-      "price": 12.19,
-      "last_price_date": "2026-12-03"
+      "price": 11.31,
+      "last_price_date": "2026-12-04"
     },
     "PLTR": {
       "symbol": "PLTR",
       "raw_symbol": "PLTR",
       "yahoo_symbol": "PLTR",
-      "price": 181.77,
-      "last_price_date": "2026-12-03"
+      "price": 177.92,
+      "last_price_date": "2026-12-04"
     },
     "PR": {
       "symbol": "PR",
       "raw_symbol": "PR",
       "yahoo_symbol": "PR",
-      "price": 21.84,
-      "last_price_date": "2026-12-03"
+      "price": 21.66,
+      "last_price_date": "2026-12-04"
     },
     "PTRN": {
       "symbol": "PTRN",
       "raw_symbol": "PTRN",
       "yahoo_symbol": "PTRN",
-      "price": 23.31,
-      "last_price_date": "2026-12-03"
+      "price": 22.73,
+      "last_price_date": "2026-12-04"
     },
     "PWR": {
       "symbol": "PWR",
       "raw_symbol": "PWR",
       "yahoo_symbol": "PWR",
-      "price": 680.28,
-      "last_price_date": "2026-12-03"
+      "price": 654.85,
+      "last_price_date": "2026-12-04"
     },
     "QCOM": {
       "symbol": "QCOM",
       "raw_symbol": "QCOM",
       "yahoo_symbol": "QCOM",
-      "price": 169.03,
-      "last_price_date": "2026-12-03"
+      "price": 161.97,
+      "last_price_date": "2026-12-04"
     },
     "QQQ": {
       "symbol": "QQQ",
       "raw_symbol": "QQQ",
       "yahoo_symbol": "QQQ",
-      "price": 672.16,
-      "last_price_date": "2026-12-03"
+      "price": 654.41,
+      "last_price_date": "2026-12-04"
     },
     "RBRK": {
       "symbol": "RBRK",
       "raw_symbol": "RBRK",
       "yahoo_symbol": "RBRK",
-      "price": 118.74,
-      "last_price_date": "2026-12-03"
+      "price": 122.65,
+      "last_price_date": "2026-12-04"
     },
     "RELY": {
       "symbol": "RELY",
       "raw_symbol": "RELY",
       "yahoo_symbol": "RELY",
-      "price": 23.31,
-      "last_price_date": "2026-12-03"
+      "price": 24.17,
+      "last_price_date": "2026-12-04"
     },
     "RKLB": {
       "symbol": "RKLB",
       "raw_symbol": "RKLB",
       "yahoo_symbol": "RKLB",
-      "price": 60.13,
-      "last_price_date": "2026-12-03"
+      "price": 55.93,
+      "last_price_date": "2026-12-04"
     },
     "SE": {
       "symbol": "SE",
       "raw_symbol": "SE",
       "yahoo_symbol": "SE",
-      "price": 70.01,
-      "last_price_date": "2026-12-03"
+      "price": 69.02,
+      "last_price_date": "2026-12-04"
     },
     "SG": {
       "symbol": "SG",
       "raw_symbol": "SG",
       "yahoo_symbol": "SG",
-      "price": 13.66,
-      "last_price_date": "2026-12-03"
+      "price": 13.82,
+      "last_price_date": "2026-12-04"
     },
     "SHOP": {
       "symbol": "SHOP",
       "raw_symbol": "SHOP",
       "yahoo_symbol": "SHOP",
-      "price": 140.92,
-      "last_price_date": "2026-12-03"
+      "price": 141.67,
+      "last_price_date": "2026-12-04"
     },
     "SKM": {
       "symbol": "SKM",
       "raw_symbol": "SKM",
       "yahoo_symbol": "SKM",
-      "price": 29.55,
-      "last_price_date": "2026-12-03"
+      "price": 29.45,
+      "last_price_date": "2026-12-04"
     },
     "SNDK": {
       "symbol": "SNDK",
       "raw_symbol": "SNDK",
       "yahoo_symbol": "SNDK",
-      "price": 101.12,
-      "last_price_date": "2026-12-03"
+      "price": 102.46,
+      "last_price_date": "2026-12-04"
     },
     "SNX": {
       "symbol": "SNX",
       "raw_symbol": "SNX",
       "yahoo_symbol": "SNX",
-      "price": 242.62,
-      "last_price_date": "2026-12-03"
+      "price": 230.91,
+      "last_price_date": "2026-12-04"
     },
     "SOFI": {
       "symbol": "SOFI",
       "raw_symbol": "SOFI",
       "yahoo_symbol": "SOFI",
-      "price": 13.48,
-      "last_price_date": "2026-12-03"
+      "price": 12.94,
+      "last_price_date": "2026-12-04"
     },
     "SPCX": {
       "symbol": "SPCX",
       "raw_symbol": "SPCX",
       "yahoo_symbol": "SPCX",
-      "price": 138.74,
-      "last_price_date": "2026-12-03"
+      "price": 132.01,
+      "last_price_date": "2026-12-04"
     },
     "SPHR": {
       "symbol": "SPHR",
       "raw_symbol": "SPHR",
       "yahoo_symbol": "SPHR",
-      "price": 135.97,
-      "last_price_date": "2026-12-03"
+      "price": 140.07,
+      "last_price_date": "2026-12-04"
     },
     "SQM": {
       "symbol": "SQM",
       "raw_symbol": "SQM",
       "yahoo_symbol": "SQM",
-      "price": 48.14,
-      "last_price_date": "2026-12-03"
+      "price": 48.75,
+      "last_price_date": "2026-12-04"
     },
     "STRL": {
       "symbol": "STRL",
       "raw_symbol": "STRL",
       "yahoo_symbol": "STRL",
-      "price": 325.08,
-      "last_price_date": "2026-12-03"
+      "price": 301.53,
+      "last_price_date": "2026-12-04"
     },
     "TEVA": {
       "symbol": "TEVA",
       "raw_symbol": "TEVA",
       "yahoo_symbol": "TEVA",
-      "price": 39.72,
-      "last_price_date": "2026-12-03"
+      "price": 40.37,
+      "last_price_date": "2026-12-04"
     },
     "TFX": {
       "symbol": "TFX",
       "raw_symbol": "TFX",
       "yahoo_symbol": "TFX",
-      "price": 164.45,
-      "last_price_date": "2026-12-03"
+      "price": 168.94,
+      "last_price_date": "2026-12-04"
     },
     "TGTX": {
       "symbol": "TGTX",
       "raw_symbol": "TGTX",
       "yahoo_symbol": "TGTX",
       "price": 70.48,
-      "last_price_date": "2026-12-03"
+      "last_price_date": "2026-12-04"
     },
     "TLT": {
       "symbol": "TLT",
       "raw_symbol": "TLT",
       "yahoo_symbol": "TLT",
-      "price": 79.87,
-      "last_price_date": "2026-12-03"
+      "price": 80.51,
+      "last_price_date": "2026-12-04"
     },
     "TPR": {
       "symbol": "TPR",
       "raw_symbol": "TPR",
       "yahoo_symbol": "TPR",
-      "price": 131.94,
-      "last_price_date": "2026-12-03"
+      "price": 128.29,
+      "last_price_date": "2026-12-04"
     },
     "TSEM": {
       "symbol": "TSEM",
       "raw_symbol": "TSEM",
       "yahoo_symbol": "TSEM",
-      "price": 145.12,
-      "last_price_date": "2026-12-03"
+      "price": 133.15,
+      "last_price_date": "2026-12-04"
     },
     "TSLA": {
       "symbol": "TSLA",
       "raw_symbol": "TSLA",
       "yahoo_symbol": "TSLA",
-      "price": 424.76,
-      "last_price_date": "2026-12-03"
+      "price": 410.65,
+      "last_price_date": "2026-12-04"
     },
     "TSM": {
       "symbol": "TSM",
       "raw_symbol": "TSM",
       "yahoo_symbol": "TSM",
-      "price": 376.05,
-      "last_price_date": "2026-12-03"
+      "price": 358.41,
+      "last_price_date": "2026-12-04"
     },
     "TT": {
       "symbol": "TT",
       "raw_symbol": "TT",
       "yahoo_symbol": "TT",
-      "price": 433.52,
-      "last_price_date": "2026-12-03"
+      "price": 422.35,
+      "last_price_date": "2026-12-04"
     },
     "TTWO": {
       "symbol": "TTWO",
       "raw_symbol": "TTWO",
       "yahoo_symbol": "TTWO",
-      "price": 229.2,
-      "last_price_date": "2026-12-03"
+      "price": 232.38,
+      "last_price_date": "2026-12-04"
     },
     "TWLO": {
       "symbol": "TWLO",
       "raw_symbol": "TWLO",
       "yahoo_symbol": "TWLO",
-      "price": 192.28,
-      "last_price_date": "2026-12-03"
+      "price": 188.73,
+      "last_price_date": "2026-12-04"
     },
     "UAL": {
       "symbol": "UAL",
       "raw_symbol": "UAL",
       "yahoo_symbol": "UAL",
-      "price": 108.95,
-      "last_price_date": "2026-12-03"
+      "price": 106.96,
+      "last_price_date": "2026-12-04"
     },
     "UGA": {
       "symbol": "UGA",
       "raw_symbol": "UGA",
       "yahoo_symbol": "UGA",
-      "price": 117.91,
-      "last_price_date": "2026-12-03"
+      "price": 115.7,
+      "last_price_date": "2026-12-04"
     },
     "ULTA": {
       "symbol": "ULTA",
       "raw_symbol": "ULTA",
       "yahoo_symbol": "ULTA",
-      "price": 636.45,
-      "last_price_date": "2026-12-03"
+      "price": 673.89,
+      "last_price_date": "2026-12-04"
     },
     "UNH": {
       "symbol": "UNH",
       "raw_symbol": "UNH",
       "yahoo_symbol": "UNH",
-      "price": 362.97,
-      "last_price_date": "2026-12-03"
+      "price": 362.16,
+      "last_price_date": "2026-12-04"
     },
     "UPS": {
       "symbol": "UPS",
       "raw_symbol": "UPS",
       "yahoo_symbol": "UPS",
-      "price": 119.13,
-      "last_price_date": "2026-12-03"
+      "price": 119.1,
+      "last_price_date": "2026-12-04"
     },
     "URI": {
       "symbol": "URI",
       "raw_symbol": "URI",
       "yahoo_symbol": "URI",
-      "price": 1169.0,
-      "last_price_date": "2026-12-03"
+      "price": 1137.73,
+      "last_price_date": "2026-12-04"
     },
     "USB": {
       "symbol": "USB",
       "raw_symbol": "USB",
       "yahoo_symbol": "USB",
-      "price": 56.94,
-      "last_price_date": "2026-12-03"
+      "price": 56.72,
+      "last_price_date": "2026-12-04"
     },
     "USFD": {
       "symbol": "USFD",
       "raw_symbol": "USFD",
       "yahoo_symbol": "USFD",
-      "price": 113.43,
-      "last_price_date": "2026-12-03"
+      "price": 114.16,
+      "last_price_date": "2026-12-04"
     },
     "UUUU": {
       "symbol": "UUUU",
       "raw_symbol": "UUUU",
       "yahoo_symbol": "UUUU",
-      "price": 6.35,
-      "last_price_date": "2026-12-03"
+      "price": 5.88,
+      "last_price_date": "2026-12-04"
     },
     "VIK": {
       "symbol": "VIK",
       "raw_symbol": "VIK",
       "yahoo_symbol": "VIK",
-      "price": 102.6,
-      "last_price_date": "2026-12-03"
+      "price": 101.77,
+      "last_price_date": "2026-12-04"
     },
     "VRT": {
       "symbol": "VRT",
       "raw_symbol": "VRT",
       "yahoo_symbol": "VRT",
-      "price": 205.54,
-      "last_price_date": "2026-12-03"
+      "price": 191.54,
+      "last_price_date": "2026-12-04"
     },
     "VSXY": {
       "symbol": "VSXY",
       "raw_symbol": "VSXY",
       "yahoo_symbol": "VSXY",
-      "price": 69.26,
-      "last_price_date": "2026-12-03"
+      "price": 75.92,
+      "last_price_date": "2026-12-04"
     },
     "VZ": {
       "symbol": "VZ",
       "raw_symbol": "VZ",
       "yahoo_symbol": "VZ",
-      "price": 47.43,
-      "last_price_date": "2026-12-03"
+      "price": 48.45,
+      "last_price_date": "2026-12-04"
     },
     "WMT": {
       "symbol": "WMT",
       "raw_symbol": "WMT",
       "yahoo_symbol": "WMT",
-      "price": 126.04,
-      "last_price_date": "2026-12-03"
+      "price": 126.76,
+      "last_price_date": "2026-12-04"
     },
     "XOM": {
       "symbol": "XOM",
       "raw_symbol": "XOM",
       "yahoo_symbol": "XOM",
-      "price": 161.37,
-      "last_price_date": "2026-12-03"
+      "price": 162.3,
+      "last_price_date": "2026-12-04"
     },
     "YPF": {
       "symbol": "YPF",
       "raw_symbol": "YPF",
       "yahoo_symbol": "YPF",
-      "price": 32.48,
-      "last_price_date": "2026-12-03"
+      "price": 33.25,
+      "last_price_date": "2026-12-04"
     },
     "ZBRA": {
       "symbol": "ZBRA",
       "raw_symbol": "ZBRA",
       "yahoo_symbol": "ZBRA",
-      "price": 328.89,
-      "last_price_date": "2026-12-03"
+      "price": 332.15,
+      "last_price_date": "2026-12-04"
     }
   },
   "failures": [
