@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-05 02:51 UTC",
+  "last_updated": "2026-12-08 07:03 UTC",
   "summary": {
-    "executions_count": 526,
+    "executions_count": 527,
     "closed_trades_count": 291,
-    "open_trades_count": 14
+    "open_trades_count": 15
   },
   "trades": [
     {
@@ -5240,6 +5240,24 @@
       "commission": 0.7,
       "strategy": "",
       "note": "",
+      "entry_exec_id": "",
+      "exit_exec_id": "",
+      "asset_class": "STK"
+    },
+    {
+      "trade_id": "open_",
+      "open_date": "20261207;1",
+      "close_date": "",
+      "symbol": "ANT",
+      "side": "Long",
+      "quantity": 5.0,
+      "entry_price": 116.58,
+      "exit_price": "",
+      "currency": "USD",
+      "realized_pnl": 0,
+      "commission": 0.35,
+      "strategy": "",
+      "note": "Open position",
       "entry_exec_id": "",
       "exit_exec_id": "",
       "asset_class": "STK"
