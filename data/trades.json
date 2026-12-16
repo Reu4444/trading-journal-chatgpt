@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-15 15:20 UTC",
+  "last_updated": "2026-12-16 09:28 UTC",
   "summary": {
-    "executions_count": 533,
+    "executions_count": 535,
     "closed_trades_count": 294,
-    "open_trades_count": 15
+    "open_trades_count": 17
   },
   "trades": [
     {
@@ -5297,6 +5297,42 @@
       "entry_exec_id": "",
       "exit_exec_id": "",
       "asset_class": "STK"
+    },
+    {
+      "trade_id": "open_",
+      "open_date": "20261215;1",
+      "close_date": "",
+      "symbol": "NOK   270319C00009000",
+      "side": "Short",
+      "quantity": 1.0,
+      "entry_price": 0.4,
+      "exit_price": "",
+      "currency": "USD",
+      "realized_pnl": 0,
+      "commission": 1.01,
+      "strategy": "",
+      "note": "Open position",
+      "entry_exec_id": "",
+      "exit_exec_id": "",
+      "asset_class": "OPT"
+    },
+    {
+      "trade_id": "open_",
+      "open_date": "20261215;1",
+      "close_date": "",
+      "symbol": "FESB 20261218 M",
+      "side": "Short",
+      "quantity": 1.0,
+      "entry_price": 267.7,
+      "exit_price": "",
+      "currency": "USD",
+      "realized_pnl": 0,
+      "commission": 1.18,
+      "strategy": "",
+      "note": "Open position",
+      "entry_exec_id": "",
+      "exit_exec_id": "",
+      "asset_class": "FUT"
     },
     {
       "trade_id": "open_",
