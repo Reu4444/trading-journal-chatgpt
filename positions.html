@@ -7,12 +7,18 @@
 <title>Open Positions · IBKR Trading Journal</title>
 <link rel="stylesheet" href="style.css?v=positions1">
 <script defer src="positions.js"></script>
+<link rel="stylesheet" href="refresh.css">
+<script defer src="refresh.js"></script>
 </head>
 <body id="positions">
 <header class="topbar">
   <div><p class="eyebrow">IBKR Trading Journal</p><h1>Open Positions</h1>
   <p class="subtitle">Actions et futures · Dernier relevé disponible</p></div>
-  <div class="status" id="updated"></div>
+  <div class="status" ><span id="updated"></span><div class="refresh-controls">
+      <button type="button" id="refreshJournal">↻ Actualiser</button>
+      <a id="importFlex" target="_blank" rel="noopener noreferrer" href="https://github.com/Reu4444/trading-journal-chatgpt/actions/workflows/update.yml">Importer depuis IBKR ↗</a>
+      <small id="refreshStatus" role="status"></small>
+    </div></div>
 </header>
 <main>
 <nav class="tabs"><a class="tab-button" href="./">← Journal</a><a class="tab-button active" aria-current="page" href="positions.html">Open Positions</a></nav>

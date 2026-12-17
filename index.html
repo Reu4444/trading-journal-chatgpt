@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>IBKR Trading Journal</title>
   <link rel="stylesheet" href="style.css?v=positions1" />
+<link rel="stylesheet" href="refresh.css">
+<script defer src="refresh.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -14,8 +16,11 @@
       <p class="subtitle">Trades IBKR matchés entrée / sortie, avec statistiques filtrables par date.</p>
     </div>
     <div class="status">
-      <span id="lastUpdated">Chargement…</span>
-    </div>
+      <span id="lastUpdated">Chargement…</span><div class="refresh-controls">
+      <button type="button" id="refreshJournal">↻ Actualiser</button>
+      <a id="importFlex" target="_blank" rel="noopener noreferrer" href="https://github.com/Reu4444/trading-journal-chatgpt/actions/workflows/update.yml">Importer depuis IBKR ↗</a>
+      <small id="refreshStatus" role="status"></small>
+    </div></div>
   </header>
 
   <main>
