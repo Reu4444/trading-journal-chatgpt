@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Positions · IBKR Trading Journal</title>
+<link rel="stylesheet" href="style.css?v=positions1">
+<script defer src="positions.js"></script>
+</head>
+<body id="positions">
+<header class="topbar">
+  <div><p class="eyebrow">IBKR Trading Journal</p><h1>Open Positions</h1>
+  <p class="subtitle">Actions et futures · Dernier relevé disponible</p></div>
+  <div class="status" id="updated"></div>
+</header>
+<main>
+<nav class="tabs"><a class="tab-button" href="./">← Journal</a><a class="tab-button active" aria-current="page" href="positions.html">Open Positions</a></nav>
+<section id="summary" class="stats-strip" hidden></section>
+<section class="panel">
+  <div class="panel-header">
+    <div><h2 id="heading">Positions protégées</h2>
+    <p role="status" id="source">Sélectionne Journal-IBKR.pem pour lire tes positions. La clé reste dans ton navigateur pendant la consultation.</p></div>
+    <label id="unlock">Ouvrir avec ma clé<input id="key" type="file" accept=".pem"></label>
+    <button id="lock" hidden>Verrouiller</button>
+  </div>
+  <div class="table-wrap" id="results" hidden>
+    <table><thead><tr><th>Ticker</th><th>Type</th><th>Sens</th><th>Qté</th><th>Devise</th><th>Prix moyen</th><th>Cours</th><th>Date du cours</th><th>P&L latent</th><th>Stop</th><th>Objectif</th></tr></thead>
+    <tbody id="rows"></tbody></table>
+    <p>Un tiret indique une donnée indisponible. Les ordres stop et les objectifs ne figurent pas dans cet export. Les totaux excluent les lignes sans P&L.</p>
+  </div>
+</section>
+</main></body></html>

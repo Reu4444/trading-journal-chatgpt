@@ -6,7 +6,7 @@ What it does:
 - Reads executions from the Flex XML.
 - Matches entries and exits FIFO by symbol + currency.
 - Outputs grouped closed trades to data/trades.json for the GitHub Pages journal.
-- Keeps unmatched positions as open trades with close_date empty.
+- Seals Open Positions or fallback estimates with Node.js and positions.pub.
 
 Required Flex Query section:
 - Trades / Executions
@@ -141,6 +141,7 @@ def parse_executions(xml: str) -> list[dict]:
             "side": side,
             "quantity": qty,
             "price": price,
+            "multiplier": to_float(trade.get("multiplier")) or 1,
             "currency": currency,
             "commission": abs(to_float(first_attr(trade, ["ibCommission", "commission"]))),
             "fifo_pnl_realized": to_float(first_attr(trade, ["fifoPnlRealized", "realizedPnl"])),
@@ -191,7 +192,7 @@ def match_round_trips(executions: list[dict]) -> tuple[list[dict], list[dict]]:
             if abs(ex.get("fifo_pnl_realized", 0)) > 1e-9:
                 ibkr_pnl_alloc = ex["fifo_pnl_realized"] * matched_qty / ex["quantity"]
 
-            realized_pnl = ibkr_pnl_alloc if ibkr_pnl_alloc else gross_pnl - entry_commission - exit_commission
+            realized_pnl = ibkr_pnl_alloc if ibkr_pnl_alloc else gross_pnl * ex.get("multiplier", 1) - entry_commission - exit_commission
 
             closed_trades.append({
                 "trade_id": f"{lot.trade_id}_{ex['trade_id']}_{len(closed_trades)+1}",
@@ -274,6 +275,7 @@ def main() -> int:
     executions = parse_executions(xml)
     closed_trades, open_trades = match_round_trips(executions)
 
+    from positions import seal, snapshot
     payload = {
         "last_updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"),
         "summary": {
@@ -281,7 +283,8 @@ def main() -> int:
             "closed_trades_count": len(closed_trades),
             "open_trades_count": len(open_trades),
         },
-        "trades": closed_trades + open_trades,
+        "trades": closed_trades,
+        "positions": seal(snapshot(xml, open_trades)),
     }
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)

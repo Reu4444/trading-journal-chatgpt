@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>IBKR Trading Journal</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=positions1" />
 </head>
 <body>
   <header class="topbar">
@@ -45,6 +45,7 @@
 
     <nav class="tabs">
       <button class="tab-button active" data-tab="journal">Journal</button>
+      <a class="tab-button" href="positions.html">Open Positions</a>
       <button class="tab-button" data-tab="statistics">Statistics</button>
       <button class="tab-button" data-tab="bestworst">Best / Worst 20%</button>
       <button class="tab-button" data-tab="ifkept">If Kept</button>
@@ -58,8 +59,9 @@
         <div class="panel-header">
           <div>
             <h2>Journal des trades</h2>
-            <p>Filtré par date de sortie. EURJPY / FX exclu des calculs. Set up et Mistake sont sauvegardés localement dans ton navigateur.</p>
+            <p>Filtré par date de sortie. Actions et futures uniquement. Set up et Mistake sont sauvegardés localement dans ton navigateur.</p>
           </div>
+          <label><input type="checkbox" id="splitFills"> Détail des lots clôturés</label>
           <input id="searchInput" type="search" placeholder="Rechercher…" />
         </div>
 
@@ -189,7 +191,7 @@
     <div class="panel-header">
       <div>
         <h2>Best / Worst 20%</h2>
-        <p>Choisis si le top 20% est calculé sur le P&L en USD ou le P&L en %. En mode P&L %, les shorts et options sont exclus.</p>
+        <p>Choisis si le top 20% est calculé sur le P&L en USD ou le P&L en %. En mode P&L %, les shorts sont exclus.</p>
       </div>
 
       <div class="best-worst-control">
@@ -437,5 +439,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="app.js"></script>
+  <script src="journal-filters.js"></script>
 </body>
 </html>

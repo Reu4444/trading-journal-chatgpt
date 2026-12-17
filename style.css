@@ -464,3 +464,14 @@ code {
   font-size: 14px;
   background: #ffffff;
 }
+
+a.tab-button {color:var(--text);text-decoration:none;display:inline-flex;align-items:center}
+a.tab-button.active {color:white}
+#positions th, #positions td {text-align:right;font-variant-numeric:tabular-nums}
+#positions :is(td,th):first-child {text-align:left}
+#positions .stat-item {min-width:130px}
+#positions #unlock {display:inline-block;background:#111;color:white;padding:12px 18px;border-radius:12px;cursor:pointer}
+#positions #unlock:focus-within {outline:3px solid #5594e3}
+#positions #key {position:absolute;width:1px;height:1px;opacity:0}
+#positions [hidden] {display:none!important}
+#positions #source {max-width:850px;line-height:1.6}
